@@ -5,7 +5,7 @@ from crewai.memory import Memory
 import os
 
 llm = LLM(
-    model="gemini/gemini-2.0-flash",      # Important: Use "gemini/" prefix
+    model="gemini/gemini-2.5-flash",      # Important: Use "gemini/" prefix
     api_key=os.getenv("GEMINI_API_KEY"),
     temperature=0.3
 )
